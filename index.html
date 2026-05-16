@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一般常識クイズ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1 class="app-title">一般常識クイズ</h1>
+
+    <div id="quiz-screen">
+      <div class="progress-bar-wrapper">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p class="progress-text" id="progress-text">問題 1 / 5</p>
+
+      <div class="card">
+        <p class="question" id="question-text"></p>
+        <div class="choices" id="choices"></div>
+        <div class="feedback" id="feedback"></div>
+        <button class="btn-next" id="btn-next" style="display:none;">次の問題へ →</button>
+      </div>
+    </div>
+
+    <div id="result-screen" style="display:none;">
+      <div class="card result-card">
+        <p class="result-emoji" id="result-emoji"></p>
+        <h2 class="result-title">クイズ終了！</h2>
+        <p class="result-score" id="result-score"></p>
+        <p class="result-comment" id="result-comment"></p>
+        <div class="chart-wrapper">
+          <canvas id="score-chart"></canvas>
+        </div>
+        <button class="btn-retry" id="btn-retry">もう一度挑戦する</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
